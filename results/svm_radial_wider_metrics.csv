@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Radial SVM (wider tuning)","svmRadial","sigma = 0.01, C = 1",0.736113756613757,0.326666666666667,0.911932367149758,0.707746478873239,0.258426966292135,0.912820512820513,0.575,0.356589147286822,0.735350043215211,15.554,0.0139999999999993

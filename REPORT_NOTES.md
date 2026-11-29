@@ -65,3 +65,10 @@ So logistic regression can miss part of the effect of amount and duration, and t
 - At the 0.5 threshold most models miss >60% of the bad applicants (McNemar p < 0.05 for 9 of 10)
 - AdaBoost: best AUC (0.747). Random forest: best lift (checks 52% of applicants to find 80% of bad). Neural network: best kappa, balanced accuracy, F1 and sensitivity
 - Idea for the discussion: a lower threshold would catch more bad applicants
+
+## Wider tuning (second round: 03b, 05c, 07d, 07e, compared in 12_wider_tuning.R)
+
+4 models had their best value at the edge of the range (or lambda never tuned), so we tested wider ranges.
+- Logistic regression, radial SVM, polynomial SVM: same best values as before, same AUC
+- AdaBoost: new best (iter 200, maxdepth 2, nu 0.2) but same test AUC 0.747; sensitivity 0.39 -> 0.44; 4x training time (184 s vs 42 s)
+- Conclusion: we keep the first round; the limit is the data, not the parameters

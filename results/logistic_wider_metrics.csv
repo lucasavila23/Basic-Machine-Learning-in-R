@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Logistic regression (wider tuning)","glmnet","alpha = 0.8, lambda = 0.02",0.750994478951001,0.297857142857143,0.929855072463768,0.697183098591549,0.280898876404494,0.887179487179487,0.531914893617021,0.367647058823529,0.735926246038605,2.247,0.00300000000000011
