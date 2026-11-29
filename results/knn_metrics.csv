@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"kNN","knn","k = 27",0.708559293765816,0.10547619047619,0.971497584541063,0.683098591549296,0.0786516853932584,0.958974358974359,0.466666666666667,0.134615384615385,0.718179199078076,1.647,0.00900000000000034

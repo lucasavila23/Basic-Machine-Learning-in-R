@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Boosted logistic","LogitBoost","nIter = 50",0.707331090407177,0.43217365967366,0.912150134710119,0.669014084507042,0.606741573033708,0.697435897435897,0.47787610619469,0.534653465346535,0.683290118121579,1.281,0.00300000000000011

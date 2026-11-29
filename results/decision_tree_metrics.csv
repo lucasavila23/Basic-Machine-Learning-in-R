@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Decision tree","rpart","cp = 0.015",0.74634736599954,0.442142857142857,0.877053140096618,0.72887323943662,0.382022471910112,0.887179487179487,0.607142857142857,0.468965517241379,0.700057620282339,0.783,0.004

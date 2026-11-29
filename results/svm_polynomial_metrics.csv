@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Polynomial SVM","svmPoly","degree = 2, scale = 0.01, C = 1",0.73501081205429,0.316904761904762,0.927536231884058,0.704225352112676,0.303370786516854,0.887179487179487,0.551020408163265,0.391304347826087,0.737885335638144,7.775,0.0129999999999999

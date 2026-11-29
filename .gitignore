@@ -4,3 +4,4 @@
 .Rproj.user/
 ~$*
 Rplots.pdf
+results/*.rds

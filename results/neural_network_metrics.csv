@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Neural network","mlpML","layer1 = 1, layer2 = 0, layer3 = 0",0.732233321831148,0.610238095238095,0.758454106280193,0.711267605633803,0.640449438202247,0.743589743589744,0.532710280373832,0.581632653061224,0.730999711898589,3.034,0.00899999999999945

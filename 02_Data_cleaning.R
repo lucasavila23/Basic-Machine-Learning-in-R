@@ -29,16 +29,36 @@ summary(data[, c("age", "credit_amount", "credit_duration")])  # all ranges plau
 # Amount and duration are skewed but the large values are real loans, so we keep them.
 # Scaling is done later inside caret (preProcess = c("center","scale")).
 
-#step5: types----
+#step5: zero variance (checklist from Session 3-5, slide 37)----
+library(caret)
+nearZeroVar(data, saveMetrics = TRUE)
+# No variable has zero or near-zero variance, so none is dropped for this reason.
+# The rare purpose categories (domestic appliances 12, vacation/others 12, repairs 20)
+# are kept: the variable as a whole still varies, and merging them would hide information.
+
+#step6: correlation (Session 3-5, slides 30-32)----
+cor(data[, c("age", "credit_amount", "credit_duration")])
+# DECISION: keep both credit_amount and credit_duration.
+# Their correlation is 0.63. On the slide 31 scale that is "moderate" (0.50-0.69);
+# the slides only drop one of a pair when the correlation is "very high" (0.90-1.00,
+# e.g. age in years vs age in months). At 0.63 each still carries its own information
+# (a long credit is not always a large one), and both are higher for bad applicants (EDA).
+# Result: no variable is removed; all 9 predictors go into the models.
+
+#step7: types----
+# Category names with spaces or "/" (e.g. "very high", "radio/TV") break some caret models
+# (ada fails on the dummy name "saving_accountsvery high"), so replace them with "_"
+for (v in c("saving_accounts", "current_account", "purpose")) data[[v]] = gsub("[ /]", "_", data[[v]])
+
 # job_status is a code (0-3), not a quantity -> factor
 data$job_status = factor(data$job_status, levels = 0:3,
                          labels = c("unskilled_nonres", "unskilled_res", "skilled", "highly_skilled"))
 data$gender = factor(data$gender)
 data$housing_status = factor(data$housing_status)
 data$saving_accounts = factor(data$saving_accounts,
-                              levels = c("none", "low", "moderate", "high", "very high"))
+                              levels = c("none", "low", "moderate", "high", "very_high"))
 data$current_account = factor(data$current_account,
-                              levels = c("none", "low", "moderate", "very high"))
+                              levels = c("none", "low", "moderate", "very_high"))
 data$purpose = factor(data$purpose)
 
 # Target: "bad" is the class we want to detect, so make it the reference (positive) class
@@ -50,6 +70,4 @@ summary(data)
 #save----
 write_xlsx(data, "credit_clean.xlsx")
 
-# Note: Excel does not keep factor levels. When loading in the modelling script, re-run:
-# data$credit_risk = relevel(factor(data$credit_risk), ref = "bad")
-# and convert the other character columns with factor().
+# Note: Excel does not keep factor levels; models/00_setup.R sets them again.

@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"AdaBoost","ada","iter = 100, maxdepth = 3, nu = 0.1",0.751256613756614,0.38,0.897004830917874,0.721830985915493,0.393258426966292,0.871794871794872,0.583333333333333,0.469798657718121,0.74681647940075,41.77,0.0949999999999989

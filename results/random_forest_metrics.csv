@@ -1,0 +1,2 @@
+"Model","Method","Best_parameters","CV_AUC","CV_Sensitivity","CV_Specificity","Test_Accuracy","Test_Sensitivity","Test_Specificity","Test_Precision","Test_F1","Test_AUC","Train_seconds","Test_seconds"
+"Random forest","rf","mtry = 4",0.731820335863814,0.293095238095238,0.919033816425121,0.707746478873239,0.370786516853933,0.861538461538462,0.55,0.442953020134228,0.736214347450303,41.285,0.0259999999999962
