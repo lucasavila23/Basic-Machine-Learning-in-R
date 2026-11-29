@@ -5,3 +5,5 @@
 ~$*
 Rplots.pdf
 results/*.rds
+results/max_auc/
+results/max_auc_log.txt

@@ -1,5 +1,6 @@
 # models/run_all.R - Run all the model files again and save how long each one takes
 # Run from the 10_Final_Project folder: Rscript models/run_all.R
+# (13_max_auc.R is not included because it takes ~40 minutes, run it by itself)
 # The times go to results/run_times.csv (they include loading the packages and the data,
 # the training and testing time alone are in each *_metrics.csv)
 

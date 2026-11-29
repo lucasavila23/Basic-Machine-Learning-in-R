@@ -72,3 +72,10 @@ So logistic regression can miss part of the effect of amount and duration, and t
 - Logistic regression, radial SVM, polynomial SVM: same best values as before, same AUC
 - AdaBoost: new best (iter 200, maxdepth 2, nu 0.2) but same test AUC 0.747; sensitivity 0.39 -> 0.44; 4x training time (184 s vs 42 s)
 - Conclusion: we keep the first round; the limit is the data, not the parameters
+
+## Going all out (models/13_max_auc.R, results/max_auc_results.csv)
+
+19 models (adds gbm, ranger, C5.0, PLS, naive Bayes, LDA, stepwise glm), ~2,300 combinations, ensemble of the top 3; chosen by CV AUC, test only to report. ~40 min on 7 cores.
+- Best CV AUC: gbm 0.764 (lab best was 0.751); but test AUC 0.742. Ensemble test 0.747 = same as the lab AdaBoost
+- Plain glm with no tuning: test 0.739. Everything between 0.70 and 0.75 -> the limit is the data
+- XGBoost dropped: CRAN version 3.x does not work with caret
