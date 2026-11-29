@@ -58,3 +58,10 @@ Only logistic regression has assumptions about the data. The other models do not
 | The S-curve fits each numeric variable | Age OK (p = 0.40); **credit_amount (p = 0.007) and credit_duration (p = 0.012) do not fit well** |
 
 So logistic regression can miss part of the effect of amount and duration, and the tree models do not have this problem. We keep it because it is easy to interpret, and we judge it on the test set like the others.
+
+## All evaluations (models/11_all_evaluations.R, results/all_evaluations.csv)
+
+- No model's accuracy is significantly above the no information rate (0.687), so accuracy is not used to choose
+- At the 0.5 threshold most models miss >60% of the bad applicants (McNemar p < 0.05 for 9 of 10)
+- AdaBoost: best AUC (0.747). Random forest: best lift (checks 52% of applicants to find 80% of bad). Neural network: best kappa, balanced accuracy, F1 and sensitivity
+- Idea for the discussion: a lower threshold would catch more bad applicants

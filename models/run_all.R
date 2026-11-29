@@ -7,7 +7,7 @@ scripts = c("models/01_decision_tree.R", "models/02_random_forest.R", "models/03
             "models/04_knn.R", "models/05_logistic_regression.R", "models/05b_logistic_assumptions.R",
             "models/06_boosted_logistic.R", "models/07_linear_svm.R", "models/07b_svm_radial.R",
             "models/07c_svm_polynomial.R", "models/08_neural_network.R",
-            "models/09_model_graphs.R", "models/10_compare_models.R")
+            "models/09_model_graphs.R", "models/10_compare_models.R", "models/11_all_evaluations.R")
 
 times = data.frame(Script = scripts, Seconds = NA, Status = NA)
 for (i in seq_along(scripts)) {
